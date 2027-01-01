@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC Alerts Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b2330; --muted: #5b6577; --accent: #0b7285; --rule: #e3e8f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #11161f; --text: #e6ebf3; --muted: #9aa5b8; --accent: #5fd0c5; --rule: #273041; }
+  }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PC Alerts Privacy Policy</h1>
+  <p class="meta">PC Alerts, by ByteAcre &middot; Effective 1 January 2027 (version 1.0)</p>
+
+  <p>PC Alerts is a Windows app that tells your phone when your PC goes offline, and lets your phone ask the PC to do a
+  few things, such as lock. For that, the PC checks in with ByteAcre's server about once a minute, and the server writes to
+  your phone through Telegram. In short: <strong>the server knows that your PC is on, its name and which phones you
+  connected. It never gets your screen, your files, what you type or your location.</strong></p>
+
+  <h2>What the PC sends to ByteAcre's server</h2>
+  <ul>
+    <li><strong>A check-in</strong> about once a minute, over an encrypted connection: that the PC is on, when Windows was
+      started, its time zone, and, after an interruption, when the internet connection was lost.</li>
+    <li><strong>A goodbye</strong> when the PC sleeps or shuts down, you sign out of Windows or you close the app, so you get
+      no false alarm.</li>
+    <li><strong>Your choices:</strong> the name shown on your phone (your PC's name unless you change it), which alerts you
+      want, how long to wait, and which actions a phone may use.</li>
+    <li><strong>Events you turned on:</strong> low battery (with the percentage) and Windows being unlocked (only that it
+      happened; the app can't know who did it).</li>
+    <li><strong>The result of a phone's request,</strong> for example that the PC was locked.</li>
+  </ul>
+
+  <h2>What ByteAcre's server stores</h2>
+  <ul>
+    <li><strong>For each PC:</strong> its name, when it was last on, asleep, shut down or offline, its time zone, when Windows
+      was started, your choices, a scrambled form of the app's sign-in, and a random number that the app
+      made for this installation (not from anything about you or your PC).</li>
+    <li><strong>For each connected phone:</strong> the Telegram chat number, the first name set in Telegram, and the day it was
+      connected. ByteAcre does not get your phone number.</li>
+    <li><strong>Times offline,</strong> with the likely cause, for 90 days.</li>
+    <li><strong>Your subscription:</strong> its end date, whether it is a free trial, and a scrambled form (a salted hash) of
+      its anonymous ID.</li>
+    <li><strong>For a short time:</strong> connection codes, the kind and time of a phone's request, and messages that are
+      waiting until Telegram accepts them.</li>
+  </ul>
+  <p>The text of a message you show on the PC with /say is passed on and not stored. ByteAcre does not store internet (IP)
+  addresses. Nothing is sold, and nothing is used for advertising or profiling.</p>
+  <p><strong>How long:</strong> everything about a PC is deleted from the server at once when you choose <strong>Delete my
+  data</strong> in the app, and otherwise 30 days after its subscription ends. Cloudflare's technical recovery copies of the
+  server's storage expire after a further 30 days.</p>
+
+  <h2>Who else is involved</h2>
+  <ul>
+    <li><strong>Telegram</strong> carries the messages between the server and your phone. Alerts (with your PC's name) and the
+      commands you send are in your Telegram chat with our bot, and Telegram keeps them under its own
+      <a href="https://telegram.org/privacy">privacy policy</a>. Delete the chat to remove them. Bot chats are not
+      end-to-end encrypted, so don't put secrets in them.</li>
+    <li><strong>Cloudflare</strong> runs the server. Like any internet service it sees the network address a request comes from
+      while handling it; the server uses it for a moment to stop abuse. Technical error messages are kept for a few
+      days. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</li>
+    <li><strong>Microsoft Store</strong> handles the free trial and the subscription. To check it, the app asks Windows for a
+      Store key and sends it to our server, which asks the Microsoft Store about your PC Alerts subscription. The key is not
+      stored, and ByteAcre never receives your name, email address or payment details. See the
+      <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.</li>
+  </ul>
+
+  <h2>What stays on your PC</h2>
+  <ul>
+    <li>Your settings, and the app's sign-in for the server (encrypted by Windows for your user account).</li>
+    <li>The list of the last 200 things phones asked for: when, which phone, what, and whether it worked. The text of messages
+      is not kept. You can clear the list in the app.</li>
+    <li>A small troubleshooting log (start and exit times, connection changes, error messages).</li>
+  </ul>
+  <p>Windows removes these when you uninstall the app. Uninstalling can't tell the server anything, so choose <strong>Delete my
+  data</strong> first if you want your data gone at once; it also clears this list and the log.</p>
+
+  <h2>What a connected phone can do</h2>
+  <p>Everyone whose phone you connect gets this PC's alerts, can see whether it is on and its recent times offline, and can use
+  the actions you turned on (lock, sleep, shut down, mute the microphone, show a message). Connect only phones of people you
+  trust, and only PCs that are yours or that you may manage. You can disconnect a phone in the app at any time, and the phone
+  can disconnect itself with /unpair. If other people use the PC, tell them that it is watched.</p>
+
+  <h2>Children</h2>
+  <p>PC Alerts is not directed at children under 13, and ByteAcre does not knowingly collect information from them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, or want your data deleted but can't open the app? Email
+  <a href="mailto:byteacre.support@gmail.com">byteacre.support@gmail.com</a>.</p>
+
+<footer>&copy; 2027 ByteAcre</footer>
+</main>
+</body>
+</html>
